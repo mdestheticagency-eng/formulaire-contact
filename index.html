@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curvers Homes - Formulaire de Contact</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .container {
+            max-width: 900px;
+            width: 100%;
+            background: white;
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            text-align: center;
+            color: #2d3748;
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #718096;
+            font-style: italic;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+        
+        .intro {
+            text-align: center;
+            color: #4a5568;
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+        
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #2d3748;
+            font-weight: 600;
+            font-size: 0.95em;
+        }
+        
+        label .required {
+            color: #e53e3e;
+        }
+        
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            font-size: 1em;
+            transition: all 0.3s;
+            font-family: inherit;
+        }
+        
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #4299e1;
+            box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.1);
+        }
+        
+        textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        
+        .checkbox-group {
+            margin-bottom: 20px;
+        }
+        
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        
+        .checkbox-item input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            margin-right: 10px;
+            cursor: pointer;
+        }
+        
+        .checkbox-item label {
+            margin: 0;
+            cursor: pointer;
+            font-weight: 500;
+        }
+        
+        .radio-group {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        
+        .radio-item {
+            display: flex;
+            align-items: center;
+        }
+        
+        .radio-item input[type="radio"] {
+            width: 18px;
+            height: 18px;
+            margin-right: 10px;
+            cursor: pointer;
+        }
+        
+        .radio-item label {
+            margin: 0;
+            cursor: pointer;
+            font-weight: 500;
+        }
+        
+        .file-upload {
+            border: 2px dashed #cbd5e0;
+            border-radius: 8px;
+            padding: 30px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .file-upload:hover {
+            border-color: #4299e1;
+            background: #f7fafc;
+        }
+        
+        .file-upload input[type="file"] {
+            display: none;
+        }
+        
+        .file-upload-label {
+            color: #718096;
+            font-size: 0.95em;
+        }
+        
+        .submit-btn {
+            width: 100%;
+            padding: 15px;
+            background: #2c7a7b;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-top: 20px;
+        }
+        
+        .submit-btn:hover {
+            background: #285e61;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(44, 122, 123, 0.3);
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+            
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Curvers Homes</h1>
+        <p class="subtitle">We intentionally limit the number of projects each year to deliver uncompromising quality and truly personalized service.</p>
+        <p class="intro">Merci de remplir ce formulaire afin que notre équipe puisse vous accompagner dans la réalisation de votre projet sur-mesure.</p>
+        
+        <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Prénom <span class="required">*</span></label>
+                    <input type="text" name="prenom" required>
+                </div>
+                <div class="form-group">
+                    <label>Nom <span class="required">*</span></label>
+                    <input type="text" name="nom" required>
+                </div>
+            </div>
+            
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Email <span class="required">*</span></label>
+                    <input type="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label>Téléphone <span class="required">*</span></label>
+                    <input type="tel" name="telephone" required>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label>Quel type de service souhaitez-vous ? <span class="required">*</span></label>
+                <div class="checkbox-group">
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="meuble" name="service[]" value="Création de meuble">
+                        <label for="meuble">Création de meuble</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="renovation" name="service[]" value="Rénovation">
+                        <label for="renovation">Rénovation</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="construction" name="service[]" value="Construction">
+                        <label for="construction">Construction</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label>Quelle est la pièce ou la zone concernée ? <span class="required">*</span></label>
+                <input type="text" name="zone" placeholder="ex : salon, cuisine, salle de bain, chambre, extension..." required>
+            </div>
+            
+            <div class="form-group">
+                <label>Date de début souhaitée <span class="required">*</span></label>
+                <input type="date" name="date" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Quel est votre niveau d'avancement ? <span class="required">*</span></label>
+                <select name="avancement" required>
+                    <option value="">Sélectionnez une option</option>
+                    <option value="Idée initiale">Idée initiale</option>
+                    <option value="Plans prêts">Plans prêts</option>
+                    <option value="Projet défini">Projet défini</option>
+                    <option value="Prêt à commencer">Prêt à commencer</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label>Quel est votre budget estimé pour ce projet ?</label>
+                <input type="text" name="budget" placeholder="ex : 50 000$ - 100 000$">
+            </div>
+            
+            <div class="form-group">
+                <label>Comment souhaitez-vous être recontacté(e) ? <span class="required">*</span></label>
+                <div class="radio-group">
+                    <div class="radio-item">
+                        <input type="radio" id="par-telephone" name="contact" value="Par téléphone" required>
+                        <label for="par-telephone">Par téléphone</label>
+                    </div>
+                    <div class="radio-item">
+                        <input type="radio" id="par-email" name="contact" value="Par email" required>
+                        <label for="par-email">Par email</label>
+                    </div>
+                    <div class="radio-item">
+                        <input type="radio" id="les-deux" name="contact" value="Les deux" required>
+                        <label for="les-deux">Les deux</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label>Décrivez brièvement votre projet, vos inspirations ou attentes <span class="required">*</span></label>
+                <textarea name="description" placeholder="Parlez-nous de votre vision, de vos besoins, de vos inspirations..." required></textarea>
+            </div>
+            
+            <div class="form-group">
+                <label>Souhaitez-vous joindre des fichiers, plans ou photos ?</label>
+                <div class="file-upload" onclick="document.getElementById('fileInput').click()">
+                    <input type="file" id="fileInput" name="files" multiple accept="image/*,.pdf,.doc,.docx">
+                    <div class="file-upload-label">
+                        📄 Cliquez pour ajouter des fichiers (images, PDF, plans...)
+                    </div>
+                </div>
+            </div>
+            
+            <button type="submit" class="submit-btn">Envoyer ma demande</button>
+        </form>
+    </div>
+    
+    <script>
+        document.getElementById('fileInput').addEventListener('change', function(e) {
+            const files = e.target.files;
+            const label = document.querySelector('.file-upload-label');
+            if (files.length > 0) {
+                label.textContent = `✅ ${files.length} fichier(s) sélectionné(s)`;
+            }
+        });
+    </script>
+</body>
+</html>
